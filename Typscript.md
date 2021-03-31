@@ -1,1 +1,1 @@
-* https://www.errietta.me/blog/getting-started-express-typescript/
+* https://www.codemag.com/Article/2011021/A-Simple-ExpressJS-and-TypeScript-Project
