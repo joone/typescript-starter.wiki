@@ -1,0 +1,1 @@
+* https://www.errietta.me/blog/getting-started-express-typescript/
