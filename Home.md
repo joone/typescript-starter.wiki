@@ -14,25 +14,23 @@ You can also run and debug your project with Visual Studio Code.
 
 Develop your web application with this template code more easily!
 
+Start your web application:
 ```
 $ npm start
 ```
 
-Run test cases
-
+Run test cases:
 ```
 $ npm test
 $ npm run-script lint
 ```
 
 Run prettier to fix styles:
-
 ```
 $ npm run style
 ```
 
-Build a Docker image and run the container image
-
+Build a Docker image and run the container:
 ```
 $ sudo ./build_docker.sh
 $ sudo docker ps
