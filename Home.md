@@ -30,6 +30,11 @@ Run prettier to fix styles:
 $ npm run style
 ```
 
+## MongoDB and TypeORM
+You need to check out the typeorm-mongdb branch.
+
+## Docker
+
 Build a Docker image and run the container:
 ```
 $ sudo ./build_docker.sh
