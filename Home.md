@@ -31,7 +31,7 @@ $ npm run style
 ```
 
 ## MongoDB and TypeORM
-You need to check out the typeorm-mongdb branch.
+You need to check out [typeorm-mongdb branch](https://github.com/joone/typescript-template/tree/typeorm-mongodb).
 
 ## Docker
 
